@@ -53,7 +53,7 @@ if (!$user) {
     class="photo-profil"
     >
  
-    <div class="badge-email"> 
+    <div class="cbadge-email"> 
         <?= htmlspecialchars($user['email']) ?> 
     </div> 
  

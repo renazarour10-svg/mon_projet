@@ -182,14 +182,14 @@ nav a:hover {
     margin-bottom: 30px;
 }
 
-.badge-email {
+.cbadge-email {
     display: inline-block;
     background: blue;
     border: 1px solid white;
     border-radius: 20px;
     padding: 6px 16px;
     font-size: 0.9rem;
-    color: blue;
+    color: whitesmoke;
     font-weight: 600;
     margin-bottom: 20px;
 }
